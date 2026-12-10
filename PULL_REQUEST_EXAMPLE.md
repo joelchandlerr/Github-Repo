@@ -20,3 +20,4 @@ Change the greeting so learners can see which version of the script is running w
 ## Net Effect
 
 Before the merge, `python greet.py` prints `Hello, world!` on `main`. After the merge, it prints `Hello from the tutorial branch!`. The script takes no arguments and gains no dependencies.
+git
